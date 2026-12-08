@@ -207,6 +207,76 @@ footer{background:var(--slate);color:var(--frost);padding:60px 0 30px}
   .cov .chip{font-size:11px}
   .gchips span{font-size:12px}
 }
+
+/* ===== services v2 ===== */
+.checker{background:var(--slate);color:var(--frost);border-radius:26px;padding:34px;margin-bottom:34px;box-shadow:0 30px 70px rgba(30,42,56,.25)}
+.chk-head{display:flex;gap:16px;align-items:center;margin-bottom:22px}
+.chk-ic{width:54px;height:54px;flex:none;border-radius:16px;background:rgba(245,158,11,.16);display:flex;align-items:center;justify-content:center;font-size:26px}
+.chk-t{font-size:22px;font-weight:800}
+.chk-s{color:#aeb9c4;font-size:15px;margin-top:3px}
+.chk-row{display:flex;gap:12px;flex-wrap:wrap}
+#devpick{flex:1;min-width:220px;background:#fff;color:var(--slate);border:0;border-radius:14px;padding:16px 18px;font-family:inherit;font-size:16px;font-weight:600;cursor:pointer}
+.chk-note{color:#aeb9c4;font-size:14px;margin-top:18px;line-height:1.7}
+.chk-note b{color:var(--amber)}
+.dp-result{margin-top:22px;display:grid;gap:14px}
+.rescard{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px}
+.rescard .rtop{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+.rescard .rbadge{font-family:'IBM Plex Mono';font-size:12px;letter-spacing:.08em;font-weight:700;color:var(--amber)}
+.rescard .rprice{font-size:22px;font-weight:800}
+.rescard h4{font-size:19px;margin-bottom:6px}
+.rescard p{color:#c6cfd8;font-size:15px;line-height:1.65;margin-bottom:14px}
+.rescard .warnline{color:#F6B84B;font-size:13.5px;margin:-6px 0 14px;font-weight:600}
+.rescard.gold{background:linear-gradient(135deg,rgba(245,158,11,.18),rgba(245,158,11,.06));border-color:rgba(245,158,11,.5)}
+.btn.sm{padding:12px 20px;font-size:15px}
+.dp-empty{background:rgba(255,255,255,.06);border:1px dashed rgba(255,255,255,.2);border-radius:16px;padding:22px;color:#c6cfd8;font-size:15px;text-align:center}
+.sgrid4{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.ocard{background:#fff;border:1px solid var(--mist);border-radius:22px;padding:30px 28px;transition:transform .2s,box-shadow .2s;text-decoration:none;color:inherit;display:block}
+.ocard:hover{transform:translateY(-5px);box-shadow:0 24px 50px rgba(30,42,56,.12)}
+.ocard .otop{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.ocard .utag{display:inline-flex;align-items:center;gap:6px;font-family:'IBM Plex Mono';font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--amberdk);background:rgba(245,158,11,.12);padding:6px 12px;border-radius:999px;font-weight:700}
+.ocard .utag.gold{color:#7a4a04}
+.ocard .price{font-size:30px;font-weight:800;color:var(--slate);line-height:1;font-family:'DM Sans'}
+.ocard .price small{font-size:14px;color:var(--fog);font-weight:700}
+.ocard h3{font-size:23px;margin-bottom:8px;color:var(--slate)}
+.ocard .lead{color:var(--graphite);font-size:15.5px;line-height:1.6}
+.ocard .mini{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:9px;font-size:14.5px;color:var(--graphite)}
+.ocard .mini .warn{color:var(--amberdk);font-weight:600}
+.gold-teaser{background:linear-gradient(135deg,#fff,#FFF6E8);border-color:rgba(245,158,11,.4)}
+.gold-teaser .tolink{display:inline-flex;align-items:center;gap:8px;margin-top:16px;color:var(--amberdk);font-weight:800;font-size:15px}
+.remote-note{display:flex;gap:14px;align-items:flex-start;background:var(--frost);border:1px solid var(--mist);border-radius:18px;padding:22px;margin-top:22px;font-size:15px;color:var(--graphite);line-height:1.7}
+.remote-note b{color:var(--slate)}
+.rn-ic{font-size:24px;flex:none}
+.dvtables{margin-top:42px}
+.dtl{background:#fff;border:1px solid var(--mist);border-radius:16px;margin-bottom:14px;overflow:hidden}
+.dtl[open]{border-color:rgba(245,158,11,.45)}
+.dtl>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px;font-weight:700;color:var(--slate);font-size:16px}
+.dtl>summary::-webkit-details-marker{display:none}
+.dtl>summary .pm{flex:none;width:28px;height:28px;border-radius:50%;background:var(--frost);display:flex;align-items:center;justify-content:center;color:var(--amberdk);font-size:20px;font-weight:700;transition:.25s}
+.dtl[open]>summary .pm{background:var(--amber);color:var(--slate);transform:rotate(45deg)}
+.dtwrap{padding:0 22px 20px}
+.dtblock{margin-top:18px}
+.dtblock h5{font-size:13px;color:var(--amberdk);margin-bottom:8px;font-family:'IBM Plex Mono';letter-spacing:.06em}
+table.dt{width:100%;border-collapse:collapse;font-size:14px}
+table.dt th{color:var(--fog);font-weight:700;font-size:12px;text-align:right;padding:8px 10px;border-bottom:2px solid var(--mist)}
+table.dt td{text-align:right;padding:9px 10px;border-bottom:1px solid var(--mist);color:var(--graphite)}
+table.dt td.chip{font-family:'IBM Plex Mono';color:var(--steel);font-weight:700;white-space:nowrap;width:1%}
+/* gold price table */
+.gtable{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--mist);border-radius:14px;overflow:hidden}
+.gtable th{background:var(--slate);color:var(--frost);text-align:right;padding:13px 18px;font-size:13px;font-weight:700}
+.gtable td{text-align:right;padding:13px 18px;border-bottom:1px solid var(--mist);color:var(--slate);font-weight:600;font-size:15px}
+.gtable tr:last-child td{border-bottom:0}
+.gtable td.gp{color:var(--amberdk);font-weight:800;font-family:'DM Sans'}
+.gtable td.gp small{color:var(--fog);font-size:12px}
+@media(max-width:900px){
+  .sgrid4{grid-template-columns:1fr}
+  .checker{padding:24px 20px}
+  .chk-row{flex-direction:column}
+  #devpick{width:100%}
+  .chk-row .btn{width:100%;justify-content:center}
+  .chk-t{font-size:19px}
+  .ocard{padding:26px 22px}
+  .actbox .gtable th,.actbox .gtable td{padding:11px 14px}
+}
 </style></head><body>
 <header id="hdr"><div class="wrap bar"><svg style="display:block;height:40px;width:auto;" xmlns="http://www.w3.org/2000/svg" viewBox="4.4 12.4 321.536 75.2"><g transform="translate(0 0) scale(1)"><g fill="#F3F7FA"><circle cx="10" cy="18" r="5.6"/><circle cx="20" cy="34" r="5.6"/><circle cx="30" cy="50" r="5.6"/><circle cx="40" cy="66" r="5.6"/><circle cx="50" cy="82" r="5.6"/><circle cx="60" cy="66" r="5.6"/><circle cx="70" cy="50" r="5.6"/><circle cx="80" cy="34" r="5.6"/></g><path fill="#F59E0B" d="M87.2 9.5H92.8V15.2H98.5V20.8H92.8V26.5H87.2V20.8H81.5V15.2H87.2Z"/></g><path fill="#F3F7FA" d="M132.38 65.4 121.16 34.60000000000001H127.496L136.032 59.328L144.612 34.60000000000001H150.904L139.684 65.4ZM154.072 65.4V43.224000000000004H160.012V65.4ZM157.064 40.188Q155.48 40.188 154.446 39.242000000000004Q153.412 38.29600000000001 153.412 36.84400000000001Q153.412 35.39200000000001 154.446 34.44600000000001Q155.48 33.50000000000001 157.064 33.50000000000001Q158.692 33.50000000000001 159.726 34.44600000000001Q160.76 35.39200000000001 160.76 36.84400000000001Q160.76 38.29600000000001 159.726 39.242000000000004Q158.692 40.188 157.064 40.188ZM173.73999999999998 65.92800000000001Q171.05599999999998 65.92800000000001 169.142 64.80600000000001Q167.22799999999998 63.684000000000005 166.21599999999998 61.506Q165.20399999999998 59.328 165.20399999999998 56.11600000000001V43.224000000000004H171.144V55.50000000000001Q171.144 58.184000000000005 172.26600000000002 59.548Q173.388 60.912000000000006 175.72 60.912000000000006Q177.21599999999998 60.912000000000006 178.35999999999999 60.230000000000004Q179.504 59.54800000000001 180.18599999999998 58.25000000000001Q180.868 56.952000000000005 180.868 55.06V43.224000000000004H186.76399999999998V65.4H181.572L181.088 61.79200000000001Q180.12 63.684000000000005 178.228 64.80600000000001Q176.33599999999998 65.92800000000001 173.73999999999998 65.92800000000001ZM192.04399999999998 65.4V43.224000000000004H197.32399999999998L197.896 47.316Q198.688 45.864000000000004 199.89799999999997 44.852000000000004Q201.10799999999998 43.84 202.66999999999996 43.26800000000001Q204.23199999999997 42.69600000000001 206.124 42.69600000000001V48.98800000000001H204.1Q202.77999999999997 48.98800000000001 201.65799999999996 49.29600000000001Q200.53599999999997 49.604000000000006 199.7 50.286Q198.86399999999998 50.968 198.42399999999998 52.156000000000006Q197.98399999999998 53.34400000000001 197.98399999999998 55.14800000000001V65.4ZM216.992 65.92800000000001Q214.22 65.92800000000001 212.416 65.02600000000001Q210.612 64.12400000000001 209.75400000000002 62.60600000000001Q208.89600000000002 61.08800000000001 208.89600000000002 59.24000000000001Q208.89600000000002 57.21600000000001 209.93 55.67600000000001Q210.964 54.13600000000001 213.054 53.25600000000001Q215.144 52.376000000000005 218.312 52.376000000000005H223.812Q223.812 50.748000000000005 223.372 49.67Q222.93200000000002 48.592000000000006 222.008 48.06400000000001Q221.084 47.53600000000001 219.544 47.53600000000001Q217.872 47.53600000000001 216.70600000000002 48.26200000000001Q215.54 48.98800000000001 215.276 50.48400000000001H209.512Q209.732 48.108000000000004 211.074 46.370000000000005Q212.416 44.632000000000005 214.638 43.66400000000001Q216.86 42.69600000000001 219.588 42.69600000000001Q222.712 42.69600000000001 225.0 43.75200000000001Q227.288 44.80800000000001 228.52 46.78800000000001Q229.752 48.76800000000001 229.752 51.672000000000004V65.4H224.736L224.076 62.01200000000001Q223.592 62.892 222.93200000000002 63.596000000000004Q222.272 64.30000000000001 221.392 64.828Q220.512 65.35600000000001 219.412 65.64200000000001Q218.312 65.92800000000001 216.992 65.92800000000001ZM218.4 61.352000000000004Q219.544 61.352000000000004 220.44600000000003 60.934000000000005Q221.348 60.516000000000005 222.008 59.790000000000006Q222.668 59.06400000000001 223.042 58.11800000000001Q223.416 57.172000000000004 223.548 56.072V56.028000000000006H219.016Q217.65200000000002 56.028000000000006 216.794 56.358000000000004Q215.936 56.688 215.54000000000002 57.304Q215.144 57.92000000000001 215.144 58.712Q215.144 59.592000000000006 215.54000000000002 60.164Q215.936 60.736000000000004 216.68400000000003 61.044000000000004Q217.43200000000002 61.352000000000004 218.4 61.352000000000004Z"/><path fill="#F3F7FA" d="M247.132 65.4V34.60000000000001H257.164Q260.816 34.60000000000001 263.16999999999996 35.81000000000001Q265.524 37.02000000000001 266.64599999999996 39.04400000000001Q267.768 41.06800000000001 267.768 43.66400000000001Q267.768 46.17200000000001 266.64599999999996 48.21800000000001Q265.524 50.26400000000001 263.192 51.49600000000001Q260.86 52.72800000000001 257.164 52.72800000000001H250.828V65.4ZM250.828 49.604000000000006H257.12Q260.816 49.604000000000006 262.4 47.976000000000006Q263.984 46.348000000000006 263.984 43.66400000000001Q263.984 40.804 262.4 39.242000000000004Q260.816 37.68000000000001 257.12 37.68000000000001H250.828ZM272.256 65.4V33.720000000000006H275.952V65.4ZM289.944 65.92800000000001Q287.392 65.92800000000001 285.478 64.91600000000001Q283.564 63.904 282.53000000000003 61.792Q281.49600000000004 59.68000000000001 281.49600000000004 56.51200000000001V43.224000000000004H285.192V56.11600000000001Q285.192 59.416000000000004 286.644 61.08800000000001Q288.096 62.760000000000005 290.736 62.760000000000005Q292.584 62.760000000000005 294.08000000000004 61.858000000000004Q295.576 60.956 296.434 59.262Q297.29200000000003 57.568000000000005 297.29200000000003 55.104000000000006V43.224000000000004H300.988V65.4H297.644L297.42400000000004 61.528000000000006Q296.41200000000003 63.596000000000004 294.432 64.762Q292.452 65.92800000000001 289.944 65.92800000000001ZM315.288 65.92800000000001Q312.516 65.92800000000001 310.47 65.00400000000002Q308.42400000000004 64.08000000000001 307.21400000000006 62.43000000000001Q306.004 60.78000000000001 305.74 58.53600000000001H309.524Q309.744 59.68000000000001 310.448 60.64800000000001Q311.152 61.61600000000001 312.36199999999997 62.21000000000001Q313.572 62.80400000000001 315.332 62.80400000000001Q316.872 62.80400000000001 317.884 62.34200000000001Q318.896 61.88000000000001 319.40200000000004 61.08800000000001Q319.908 60.29600000000001 319.908 59.37200000000001Q319.908 58.00800000000001 319.27 57.30400000000001Q318.632 56.60000000000001 317.4 56.18200000000001Q316.168 55.76400000000001 314.408 55.456Q312.956 55.19200000000001 311.548 54.75200000000001Q310.14 54.312000000000005 309.03999999999996 53.586000000000006Q307.94 52.86000000000001 307.302 51.804Q306.664 50.748000000000005 306.664 49.208000000000006Q306.664 47.316 307.632 45.842000000000006Q308.6 44.36800000000001 310.42600000000004 43.53200000000001Q312.252 42.69600000000001 314.672 42.69600000000001Q318.236 42.69600000000001 320.43600000000004 44.412000000000006Q322.636 46.12800000000001 323.03200000000004 49.38400000000001H319.38Q319.16 47.712 317.95000000000005 46.766000000000005Q316.74 45.82000000000001 314.628 45.82000000000001Q312.56 45.82000000000001 311.48199999999997 46.656000000000006Q310.404 47.492000000000004 310.404 48.85600000000001Q310.404 49.736000000000004 310.998 50.418000000000006Q311.592 51.10000000000001 312.75800000000004 51.584Q313.92400000000004 52.068000000000005 315.64 52.376000000000005Q317.84000000000003 52.772000000000006 319.644 53.432Q321.44800000000004 54.092000000000006 322.57000000000005 55.39Q323.692 56.688 323.692 59.06400000000001Q323.692 61.132000000000005 322.658 62.672000000000004Q321.624 64.212 319.732 65.07000000000001Q317.84000000000003 65.92800000000001 315.288 65.92800000000001Z"/></svg>
 <nav><a href="#unlock">فك القفل</a><a href="#activation">الخدمة الذهبية</a><a href="#how">كيف نعمل</a><a href="#faq">الأسئلة</a><a href="#contact">تواصل</a></nav>
@@ -241,48 +311,87 @@ footer{background:var(--slate);color:var(--frost);padding:60px 0 30px}
 
 <section class="unlock" id="unlock"><div class="wrap">
 <div class="sec-head reveal">
-<div class="mono eyebrow">فك القفل</div>
+<div class="mono eyebrow">الخدمات والأسعار</div>
 <h2>خدمات فك قفل iCloud.</h2>
-<p>حلول فكّ قفل التفعيل لأجهزة Apple — تختلف الأسعار من جهاز إلى آخر وحسب الخدمة المطلوبة.</p>
+<p>اختر نوع جهازك وسنعرض لك الخدمات المتاحة له وأسعارها فوراً — الأسعار بالريال العُماني.</p>
 </div>
-<div class="ugrid">
-<div class="ucard reveal">
-<span class="utag">الخدمة الأولى</span>
-<h3>فك قفل iCloud (Bypass)</h3>
-<p class="lead">تخطّي قفل الآيكلاود مهما كان إصدار النظام المثبّت — يشمل جميع الإصدارات بدون استثناء. تُغطّى الأجهزة حسب نوع المعالج:</p>
-<ul class="cov">
-<li><span class="chip">A5 / A5X – A9</span><span class="dv">آيفون 4S حتى 6s / SE (الجيل الأول)، آيبادات، Apple TV و HomePod المرتبطة.</span></li>
-<li><span class="chip">A10 / A10X · A11 Bionic · S1P–S3 · T2</span><span class="dv">آيفون 7 / 8 / X، Apple Watch 1–3، أجهزة Mac بمعالج Intel (2018–2020).</span></li>
-<li><span class="chip">A12 / A12X / A12Z · A13 Bionic · S4 / S5</span><span class="dv">آيفون XS / XR / 11 وما يقابلها من آيبادات، Apple Watch 4 / 5 / SE، HomePod mini.</span></li>
-</ul>
-<div class="foot"><span class="pill">🏬 يتطلب حضور الجهاز</span><span class="pill">💲 غالباً الأرخص</span><a class="btn amber" href="https://wa.me/96896904500" target="_blank" rel="noopener">استفسر عن السعر <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E2A38" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+
+<!-- device checker -->
+<div class="checker reveal">
+<div class="chk-head"><span class="chk-ic">🔎</span><div><div class="chk-t">تحقّق من خدمات جهازك</div><div class="chk-s">اختر موديل الآيفون لعرض الخدمات المتاحة والأسعار</div></div></div>
+<div class="chk-row">
+<select id="devpick" aria-label="اختر جهازك"><option value="">— اختر موديل جهازك —</option></select>
+<button type="button" id="devgo" class="btn amber">اعرض خدماتي المتاحة</button>
 </div>
-<div class="ucard reveal">
-<span class="utag">الخدمة الثانية</span>
-<h3>فك قفل iCloud لآيفون 12 إلى 17</h3>
-<p class="lead">يشمل جميع موديلات آيفون من الجيل 12 وحتى 17 بجميع أنواعها، بشرط أن يكون نظام التشغيل على الجهاز بإصدار معيّن.</p>
-<div class="cond">📱 الشرط: نظام iOS 26.1</div>
-<div class="foot"><span class="pill">🏬 يتطلب حضور الجهاز</span><a class="btn amber" href="https://wa.me/96896904500" target="_blank" rel="noopener">استفسر عن السعر <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E2A38" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+<div id="dpResult" class="dp-result" hidden></div>
+<p class="chk-note">لا تجد جهازك؟ خدمة <b>تخطّي الآيكلاود</b> تدعم من iPhone 4S حتى 17 Pro Max على نظام iOS 26.1 فأقل. راسلنا للتأكد.</p>
 </div>
+
+<!-- services overview -->
+<div class="sgrid4">
+<div class="ocard reveal">
+<div class="otop"><span class="utag">الخدمة الأولى</span><span class="price">8 <small>ر.ع</small></span></div>
+<h3>فك الأجهزة القديمة</h3>
+<p class="lead">فكّ الأجهزة المصابة بثغرة <b>Checkm8</b> (معالجات A5 حتى A11).</p>
+<ul class="mini"><li>🏬 حضور الجهاز، أو عن بُعد عبر AnyDesk (تحتاج حاسوباً)</li><li>📱 iPhone / iPad / iPod / Apple Watch / Apple TV</li></ul>
+</div>
+<div class="ocard reveal">
+<div class="otop"><span class="utag">الخدمة الثانية</span><span class="price">13 <small>ر.ع</small></span></div>
+<h3>فك الأجهزة الأحدث</h3>
+<p class="lead">للأجهزة بمعالج <b>A12 / A13</b> (من iPhone XR حتى 11 Pro Max و SE2).</p>
+<ul class="mini"><li>🏬 حضور الجهاز إلزامي</li><li>🔧 الثغرة فيزيائية وتتطلب قطعاً خارجية</li></ul>
+</div>
+<div class="ocard reveal">
+<div class="otop"><span class="utag">الخدمة الثالثة</span><span class="price">20 <small>ر.ع</small></span></div>
+<h3>تخطّي الآيكلاود</h3>
+<p class="lead">للأجهزة المدعومة من <b>4S حتى 17 Pro Max</b> بإصدار iOS 26.1 فأقل.</p>
+<ul class="mini"><li>🏬 حضور الجهاز، أو عن بُعد عبر AnyDesk</li><li class="warn">⚠️ لا شبكة خلوية · يوقف التحديثات · الفورمات يُعيد القفل</li></ul>
+</div>
+<a class="ocard gold-teaser reveal" href="#activation">
+<div class="otop"><span class="utag gold">الخدمة الذهبية ⭐</span><span class="price">من 30 <small>ر.ع</small></span></div>
+<h3>فك رسمي من Apple</h3>
+<p class="lead">فكّ آيكلاود رسمي 100% — كل شيء يبقى يعمل. نسبة نجاح ~90%.</p>
+<span class="tolink">شاهد الأسعار بالتفصيل <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2A38" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+</a>
+</div>
+
+<!-- remote note -->
+<div class="remote-note reveal"><span class="rn-ic">💻</span><div><b>الفك عن بُعد (AnyDesk):</b> للخدمتين الأولى والثالثة يمكن الفك دون حضور — ندخل معك مكالمة، تمنحنا التحكم عبر أداة AnyDesk، نوصّل الحاسوب بالجهاز ونشغّل أداتنا الخاصة. أما الخدمة الثانية فتتطلب حضور الجهاز.</div></div>
+
+<!-- reference tables -->
+<div class="dvtables">
+<div class="mono eyebrow" style="margin-bottom:14px">قوائم الأجهزة المدعومة بالتفصيل</div>
+
+<details class="dtl reveal"><summary><span>أجهزة الخدمة الأولى — المصابة بـ Checkm8 (A5–A11)</span><span class="pm">+</span></summary><div class="dtwrap">
+<div class="dtblock"><h5>أجهزة iPhone</h5><table class="dt"><tr><th>المعالج</th><th>الجهاز</th></tr><tr><td class="chip">A5</td><td>iPhone 4S</td></tr><tr><td class="chip">A6</td><td>iPhone 5</td></tr><tr><td class="chip">A6</td><td>iPhone 5C</td></tr><tr><td class="chip">A7</td><td>iPhone 5S</td></tr><tr><td class="chip">A8</td><td>iPhone 6</td></tr><tr><td class="chip">A8</td><td>iPhone 6 Plus</td></tr><tr><td class="chip">A9</td><td>iPhone 6S</td></tr><tr><td class="chip">A9</td><td>iPhone 6S Plus</td></tr><tr><td class="chip">A9</td><td>iPhone SE (الجيل الأول)</td></tr><tr><td class="chip">A10</td><td>iPhone 7</td></tr><tr><td class="chip">A10</td><td>iPhone 7 Plus</td></tr><tr><td class="chip">A11</td><td>iPhone 8</td></tr><tr><td class="chip">A11</td><td>iPhone 8 Plus</td></tr><tr><td class="chip">A11</td><td>iPhone X</td></tr></table></div><div class="dtblock"><h5>أجهزة iPad</h5><table class="dt"><tr><th>المعالج</th><th>الجهاز</th></tr><tr><td class="chip">A5</td><td>iPad 2</td></tr><tr><td class="chip">A5X</td><td>iPad 3</td></tr><tr><td class="chip">A6X</td><td>iPad 4</td></tr><tr><td class="chip">A7</td><td>iPad Air 1</td></tr><tr><td class="chip">A7</td><td>iPad mini 2</td></tr><tr><td class="chip">A7</td><td>iPad mini 3</td></tr><tr><td class="chip">A8</td><td>iPad Air 2</td></tr><tr><td class="chip">A8</td><td>iPad mini 4</td></tr><tr><td class="chip">A9</td><td>iPad 5 (2017)</td></tr><tr><td class="chip">A10</td><td>iPad 6 (2018)</td></tr><tr><td class="chip">A10</td><td>iPad 7 (2019)</td></tr><tr><td class="chip">A9X</td><td>iPad Pro 9.7"</td></tr><tr><td class="chip">A9X</td><td>iPad Pro 12.9" (الجيل الأول)</td></tr><tr><td class="chip">A10X</td><td>iPad Pro 10.5"</td></tr><tr><td class="chip">A10X</td><td>iPad Pro 12.9" (الجيل الثاني)</td></tr></table></div><div class="dtblock"><h5>أجهزة iPod Touch</h5><table class="dt"><tr><th>المعالج</th><th>الجهاز</th></tr><tr><td class="chip">A5</td><td>iPod Touch (الجيل الخامس)</td></tr><tr><td class="chip">A8</td><td>iPod Touch (الجيل السادس)</td></tr><tr><td class="chip">A10</td><td>iPod Touch (الجيل السابع)</td></tr></table></div><div class="dtblock"><h5>Apple Watch</h5><table class="dt"><tr><th>المعالج</th><th>الجهاز</th></tr><tr><td class="chip">S1P</td><td>Apple Watch Series 1</td></tr><tr><td class="chip">S2</td><td>Apple Watch Series 2</td></tr><tr><td class="chip">S3</td><td>Apple Watch Series 3</td></tr></table></div><div class="dtblock"><h5>Apple TV</h5><table class="dt"><tr><th>المعالج</th><th>الجهاز</th></tr><tr><td class="chip">A5</td><td>Apple TV (الجيل الثالث)</td></tr><tr><td class="chip">A10X</td><td>Apple TV 4K (الجيل الأول)</td></tr></table></div>
+</div></details>
+
+<details class="dtl reveal"><summary><span>أجهزة الخدمة الثانية — A12 / A13 (ثغرة فيزيائية)</span><span class="pm">+</span></summary><div class="dtwrap">
+<div class="dtblock"><h5>أجهزة iPhone</h5><table class="dt"><tr><th>المعالج</th><th>الجهاز</th></tr><tr><td class="chip">A12</td><td>iPhone XS</td></tr><tr><td class="chip">A12</td><td>iPhone XS Max</td></tr><tr><td class="chip">A12</td><td>iPhone XR</td></tr><tr><td class="chip">A13</td><td>iPhone 11</td></tr><tr><td class="chip">A13</td><td>iPhone 11 Pro</td></tr><tr><td class="chip">A13</td><td>iPhone 11 Pro Max</td></tr><tr><td class="chip">A13</td><td>iPhone SE (الجيل الثاني - 2020)</td></tr></table></div><div class="dtblock"><h5>أجهزة iPad</h5><table class="dt"><tr><th>المعالج</th><th>الجهاز</th></tr><tr><td class="chip">A12</td><td>iPad Air (الجيل الثالث)</td></tr><tr><td class="chip">A12</td><td>iPad mini (الجيل الخامس)</td></tr><tr><td class="chip">A12</td><td>iPad (الجيل الثامن - 2020)</td></tr><tr><td class="chip">A13</td><td>iPad (الجيل التاسع - 2021)</td></tr></table></div><div class="dtblock"><h5>Apple Watch</h5><table class="dt"><tr><th>المعالج</th><th>الجهاز</th></tr><tr><td class="chip">S4</td><td>Apple Watch Series 4</td></tr><tr><td class="chip">S5</td><td>Apple Watch Series 5</td></tr><tr><td class="chip">S5</td><td>Apple Watch SE (الجيل الأول - 2020)</td></tr></table></div><div class="dtblock"><h5>Apple TV</h5><table class="dt"><tr><th>المعالج</th><th>الجهاز</th></tr><tr><td class="chip">A12</td><td>Apple TV 4K (الجيل الثاني - 2021)</td></tr></table></div><div class="dtblock"><h5>أجهزة Apple أخرى</h5><table class="dt"><tr><th>المعالج</th><th>الجهاز</th></tr><tr><td class="chip">S5</td><td>HomePod mini</td></tr><tr><td class="chip">A13</td><td>Apple Studio Display</td></tr></table></div>
+</div></details>
+
+<details class="dtl reveal"><summary><span>أجهزة غير مصابة بـ Checkm8 (مهم عند فحص الجهاز قبل الشراء)</span><span class="pm">+</span></summary><div class="dtwrap">
+<div class="dtblock"><h5>أجهزة لا تدعمها ثغرة Checkm8</h5><table class="dt"><tr><th>المعالج</th><th>الجهاز</th></tr><tr><td class="chip">A11</td><td>iPhone X</td></tr><tr><td class="chip">A12</td><td>iPhone XR</td></tr><tr><td class="chip">A12</td><td>iPhone XS / XS Max</td></tr><tr><td class="chip">A13</td><td>سلسلة iPhone 11</td></tr><tr><td class="chip">A14</td><td>سلسلة iPhone 12</td></tr><tr><td class="chip">A12</td><td>iPad Air 3</td></tr><tr><td class="chip">A12</td><td>iPad mini 5</td></tr><tr><td class="chip">A14</td><td>iPad Air 4</td></tr><tr><td class="chip">A12</td><td>iPad 8</td></tr><tr><td class="chip">A13</td><td>iPad 9</td></tr><tr><td class="chip">A14</td><td>iPad 10</td></tr></table></div>
+</div></details>
+
 </div>
 </div></section>
 <section class="actnote gold" id="activation"><div class="wrap">
 <div class="actbox reveal">
 <div>
 <div class="mono gtag">الخدمة الذهبية ⭐</div>
-<h2 style="font-size:clamp(28px,3.6vw,42px);margin:12px 0">فك عن بُعد — بدون تسليم الجهاز.</h2>
-<p style="color:var(--graphite);font-size:17px">فكّ قفل iCloud بالكامل <b>عن بُعد</b> مع بقاء الشبكة الخلوية (الشريحة) تعمل بشكل طبيعي. فكّ أصلي 100% من Apple، دون أي تعقيد ودون الحاجة لإحضار الجهاز.</p>
-<div class="gchips"><span>✅ فكّ أصلي 100% من Apple</span><span>📶 الشبكة الخلوية تبقى تعمل</span><span>🚚 دون تسليم الجهاز</span></div>
-<a class="btn amber" href="https://wa.me/96896904500" target="_blank" rel="noopener" style="margin-top:26px">تحقّق من أهلية جهازك <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E2A38" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+<h2 style="font-size:clamp(28px,3.6vw,42px);margin:12px 0">فكّ آيكلاود رسمي 100% من Apple.</h2>
+<p style="color:var(--graphite);font-size:17px">أرسل لنا <b>الرقم التسلسلي (Serial)</b> أو <b>IMEI</b> لجهازك للتأكد أنه مشمول بهذه الخدمة. فكّ رسمي يبقى نهائياً وكل شيء يعمل، بما في ذلك الشبكة الخلوية.</p>
+<div class="gchips"><span>✅ رسمي من Apple</span><span>📶 الشبكة الخلوية تعمل</span><span>🎯 نسبة نجاح ~90%</span></div>
+<a class="btn amber" href="https://wa.me/96896904500" target="_blank" rel="noopener" style="margin-top:24px">تحقّق من أهلية جهازك <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2A38" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+<p style="color:var(--fog);font-size:14px;margin-top:16px">الخدمة تشمل Apple Watch، والتسعير لها يكون عند التواصل.</p>
 </div>
 <div>
-<div class="kt">٤ خطوات واضحة</div>
-<ol class="gsteps">
-<li><span>إرسال الرقم التسلسلي (Serial) أو IMEI.</span></li>
-<li><span>فحص الأهلية والتأكد من إمكانية الفك.</span></li>
-<li><span>الاتفاق على السعر ودفع العربون.</span></li>
-<li><span>الانتظار من 24 ساعة إلى شهر، ثم نتواصل معك لإكمال الإجراءات.</span></li>
-</ol>
+<div class="kt">قائمة الأسعار</div>
+<table class="gtable">
+<tr><th>الفئة</th><th>السعر</th></tr>
+<tr><td>iPhone XS / XR</td><td class="gp">30 <small>ر.ع</small></td></tr><tr><td>iPhone 11</td><td class="gp">35 <small>ر.ع</small></td></tr><tr><td>iPhone 12</td><td class="gp">40 <small>ر.ع</small></td></tr><tr><td>iPhone 13</td><td class="gp">45 <small>ر.ع</small></td></tr><tr><td>iPhone 14</td><td class="gp">50 <small>ر.ع</small></td></tr><tr><td>iPhone 15</td><td class="gp">55 <small>ر.ع</small></td></tr><tr><td>iPhone 16</td><td class="gp">60 <small>ر.ع</small></td></tr><tr><td>iPhone 17</td><td class="gp">65 <small>ر.ع</small></td></tr>
+</table>
 </div>
 </div>
 </div></section>
@@ -314,5 +423,62 @@ mb.addEventListener('click',function(){mn.classList.toggle('open')});
 mn.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mn.classList.remove('open')})});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(function(el,i){el.style.transitionDelay=(i%3*0.08)+'s';io.observe(el)});
+</script>
+<script>
+(function(){
+var WA='https://wa.me/96896904500';
+var D=[
+{n:"iPhone 17 Pro Max",g:65},{n:"iPhone 17 Pro",g:65},{n:"iPhone 17 Air",g:65},{n:"iPhone 17",g:65},
+{n:"iPhone 16 Pro Max",g:60},{n:"iPhone 16 Pro",g:60},{n:"iPhone 16 Plus",g:60},{n:"iPhone 16",g:60},{n:"iPhone 16e",g:60},
+{n:"iPhone 15 Pro Max",g:55},{n:"iPhone 15 Pro",g:55},{n:"iPhone 15 Plus",g:55},{n:"iPhone 15",g:55},
+{n:"iPhone 14 Pro Max",g:50},{n:"iPhone 14 Pro",g:50},{n:"iPhone 14 Plus",g:50},{n:"iPhone 14",g:50},
+{n:"iPhone SE (الجيل الثالث)",g:"c"},
+{n:"iPhone 13 Pro Max",g:45},{n:"iPhone 13 Pro",g:45},{n:"iPhone 13",g:45},{n:"iPhone 13 mini",g:45},
+{n:"iPhone 12 Pro Max",g:40},{n:"iPhone 12 Pro",g:40},{n:"iPhone 12",g:40},{n:"iPhone 12 mini",g:40},
+{n:"iPhone SE (الجيل الثاني)",s2:1,g:"c"},
+{n:"iPhone 11 Pro Max",s2:1,g:35},{n:"iPhone 11 Pro",s2:1,g:35},{n:"iPhone 11",s2:1,g:35},
+{n:"iPhone XS Max",s2:1,g:30},{n:"iPhone XS",s2:1,g:30},{n:"iPhone XR",s2:1,g:30},
+{n:"iPhone X",s1:1},{n:"iPhone 8 Plus",s1:1},{n:"iPhone 8",s1:1},{n:"iPhone 7 Plus",s1:1},{n:"iPhone 7",s1:1},
+{n:"iPhone 6S Plus",s1:1},{n:"iPhone 6S",s1:1},{n:"iPhone SE (الجيل الأول)",s1:1},
+{n:"iPhone 6 Plus",s1:1},{n:"iPhone 6",s1:1},{n:"iPhone 5S",s1:1},{n:"iPhone 5C",s1:1},{n:"iPhone 5",s1:1},{n:"iPhone 4S",s1:1}
+];
+var sel=document.getElementById('devpick');
+if(!sel) return;
+D.forEach(function(d){var o=document.createElement('option');o.value=d.n;o.textContent=d.n;sel.appendChild(o);});
+var box=document.getElementById('dpResult'),btn=document.getElementById('devgo');
+function wa(dev,svc,price){var t='مرحباً، جهازي '+dev+' وأرغب بخدمة: '+svc+(price?' ('+price+' ر.ع)':'')+'. هل هي متاحة؟';return WA+'?text='+encodeURIComponent(t);}
+function card(cls,badge,price,title,desc,warn,dev,svcname,wprice){
+ return '<div class="rescard '+cls+'"><div class="rtop"><span class="rbadge">'+badge+'</span><span class="rprice">'+price+'</span></div>'+
+  '<h4>'+title+'</h4><p>'+desc+'</p>'+(warn?'<div class="warnline">'+warn+'</div>':'')+
+  '<a class="btn amber sm" href="'+wa(dev,svcname,wprice)+'" target="_blank" rel="noopener">اطلب هذه الخدمة</a></div>';
+}
+function render(){
+ var d=D.filter(function(x){return x.n===sel.value;})[0];
+ if(!d){box.hidden=true;box.innerHTML='';return;}
+ var html='';
+ if(d.g!=null){
+   var gp=(d.g==='c')?'عند التواصل':(d.g+' ر.ع');
+   html+=card('gold','الخدمة الذهبية ⭐',gp,'فك رسمي من Apple',
+     'فكّ آيكلاود رسمي 100% — كل شيء يبقى يعمل بما فيها الشبكة الخلوية. نحتاج Serial/IMEI للتأكد من الأهلية (نسبة نجاح ~90%).',
+     '', d.n,'الخدمة الذهبية (فك رسمي)', d.g==='c'?'':d.g);
+ }
+ if(d.s2){
+   html+=card('','الخدمة الثانية','13 ر.ع','فك الأجهزة الأحدث',
+     'فكّ كامل للجهاز (معالج A12/A13). الثغرة فيزيائية وتتطلب قطعاً خارجية، لذا يجب حضور الجهاز عندنا.',
+     '🏬 حضور الجهاز إلزامي', d.n,'فك الأجهزة الأحدث','13');
+ }
+ if(d.s1){
+   html+=card('','الخدمة الأولى','8 ر.ع','فك الأجهزة القديمة',
+     'فكّ عبر ثغرة Checkm8. يمكن حضور الجهاز أو الفك عن بُعد عبر AnyDesk (تحتاج حاسوباً).',
+     '', d.n,'فك الأجهزة القديمة','8');
+ }
+ html+=card('','الخدمة الثالثة','20 ر.ع','تخطّي الآيكلاود',
+   'متاح لجهازك على نظام iOS 26.1 فأقل. حضور الجهاز أو عن بُعد عبر AnyDesk.',
+   '⚠️ لا شبكة خلوية · يوقف التحديثات · الفورمات يُعيد القفل', d.n,'تخطّي الآيكلاود','20');
+ box.innerHTML=html;box.hidden=false;
+}
+btn.addEventListener('click',render);
+sel.addEventListener('change',render);
+})();
 </script>
 </body></html>
